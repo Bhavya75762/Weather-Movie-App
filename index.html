@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather + Movie Search App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">☀️🎥</div>
+                <div>
+                    <h1>Weather + Movie Search</h1>
+                    <p class="tagline">Real-time weather forecasts and instant movie discovery in one beautiful app.</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="app-card weather-card">
+                <div class="card-header">
+                    <div class="card-icon">🌤</div>
+                    <div>
+                        <h2>Weather Finder</h2>
+                        <p>Search by city name and view current weather conditions.</p>
+                    </div>
+                </div>
+                <form id="weatherForm" class="search-form">
+                    <label class="sr-only" for="city">City Name</label>
+                    <input id="city" type="text" placeholder="Enter city name" autocomplete="off" />
+                    <button type="submit" class="btn">Search Weather</button>
+                </form>
+                <div id="weatherResult" class="result-panel"></div>
+            </section>
+
+            <section class="app-card movie-card">
+                <div class="card-header">
+                    <div class="card-icon">🎬</div>
+                    <div>
+                        <h2>Movie Search</h2>
+                        <p>Find movie posters, ratings, release info, and plot details.</p>
+                    </div>
+                </div>
+                <form id="movieForm" class="search-form">
+                    <label class="sr-only" for="movie">Movie Name</label>
+                    <input id="movie" type="text" placeholder="Enter movie title" autocomplete="off" />
+                    <button type="submit" class="btn">Search Movies</button>
+                </form>
+                <div id="movieResult" class="result-panel"></div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Built with HTML, CSS & JavaScript using OpenWeatherMap and OMDB APIs.</p>
+            <p>© 2026 Weather-Movie-App</p>
+        </footer>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
